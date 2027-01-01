@@ -14,6 +14,7 @@
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0344-reverse-string) |
 | [0771-jewels-and-stones](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0771-jewels-and-stones) |
 ## Depth-First Search
 |  |
@@ -39,4 +40,8 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0802-find-eventual-safe-states) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
