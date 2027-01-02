@@ -19,18 +19,22 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0802-find-eventual-safe-states) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0802-find-eventual-safe-states) |
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0802-find-eventual-safe-states) |
 ## Kosaraju's Algorithm
 |  |
@@ -44,4 +48,8 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0344-reverse-string) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/gurneevkaurgrewal/LeetCode/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
